@@ -1,0 +1,7 @@
+step,rows_left
+Raw export,81601
+Exact duplicate rows removed,80786
+Sales only (no mortgages or gifts),61046
+Market sales only (no developer registrations or lease-to-own),59765
+Residential flats with a room count,42561
+Extreme 0.5% of price per sqm removed at each end,42133
